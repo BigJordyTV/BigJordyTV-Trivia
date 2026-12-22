@@ -1,0 +1,542 @@
+[
+  [
+    "Science",
+    "Which principle states that no two identical fermions can occupy the same quantum state?",
+    "Pauli exclusion principle",
+    "Heisenberg uncertainty principle",
+    "Bernoulli principle",
+    "Huygens principle",
+    "Genius"
+  ],
+  [
+    "Science",
+    "Which organelle contains thylakoid membranes?",
+    "Chloroplast",
+    "Lysosome",
+    "Peroxisome",
+    "Golgi apparatus",
+    "Genius"
+  ],
+  [
+    "Science",
+    "Which element has atomic number 74?",
+    "Tungsten",
+    "Tantalum",
+    "Rhenium",
+    "Hafnium",
+    "Genius"
+  ],
+  [
+    "Science",
+    "What is the SI unit of catalytic activity?",
+    "Katal",
+    "Sievert",
+    "Weber",
+    "Siemens",
+    "Genius"
+  ],
+  [
+    "Science",
+    "Which enzyme synthesizes RNA from a DNA template?",
+    "RNA polymerase",
+    "DNA ligase",
+    "Reverse transcriptase",
+    "DNA helicase",
+    "Genius"
+  ],
+  [
+    "Science",
+    "Which type of bond links successive amino acids in a protein?",
+    "Peptide bond",
+    "Glycosidic bond",
+    "Phosphodiester bond",
+    "Ionic bond",
+    "Genius"
+  ],
+  [
+    "Science",
+    "What is the term for the direct transition of a solid into a gas?",
+    "Sublimation",
+    "Condensation",
+    "Deposition",
+    "Ionization",
+    "Genius"
+  ],
+  [
+    "Science",
+    "What is the name of the boundary between Earth's crust and mantle?",
+    "Mohorovičić discontinuity",
+    "Gutenberg discontinuity",
+    "Lehmann discontinuity",
+    "Van Allen belt",
+    "Genius"
+  ],
+  [
+    "Science",
+    "Which particle mediates the electromagnetic interaction?",
+    "Photon",
+    "Gluon",
+    "W boson",
+    "Higgs boson",
+    "Genius"
+  ],
+  [
+    "Science",
+    "What is the most abundant element in Earth's crust by mass?",
+    "Oxygen",
+    "Silicon",
+    "Aluminum",
+    "Iron",
+    "Genius"
+  ],
+  [
+    "History",
+    "Which treaty concluded the War of the Spanish Succession between Britain and France in 1713?",
+    "Treaty of Utrecht",
+    "Treaty of Tordesillas",
+    "Treaty of Ghent",
+    "Treaty of Verdun",
+    "Genius"
+  ],
+  [
+    "History",
+    "Which empire was ruled by Mansa Musa in the fourteenth century?",
+    "Mali Empire",
+    "Songhai Empire",
+    "Aksumite Empire",
+    "Kanem-Bornu Empire",
+    "Genius"
+  ],
+  [
+    "History",
+    "Which ancient city was the capital of the Hittite Empire?",
+    "Hattusa",
+    "Nineveh",
+    "Ur",
+    "Persepolis",
+    "Genius"
+  ],
+  [
+    "History",
+    "Which ruler commissioned the compilation known as the Corpus Juris Civilis?",
+    "Justinian I",
+    "Constantine I",
+    "Theodosius I",
+    "Heraclius",
+    "Genius"
+  ],
+  [
+    "History",
+    "The Meiji Restoration began in which year?",
+    "1868",
+    "1853",
+    "1877",
+    "1894",
+    "Genius"
+  ],
+  [
+    "History",
+    "Which conference of 1884–1885 established rules for European colonial claims in Africa?",
+    "Berlin Conference",
+    "Vienna Congress",
+    "Algeciras Conference",
+    "Potsdam Conference",
+    "Genius"
+  ],
+  [
+    "History",
+    "Which dynasty ruled China when the Yongle Encyclopedia was commissioned?",
+    "Ming",
+    "Qing",
+    "Yuan",
+    "Song",
+    "Genius"
+  ],
+  [
+    "History",
+    "Who led the Haitian independence movement and became its first emperor?",
+    "Jean-Jacques Dessalines",
+    "Toussaint Louverture",
+    "Henri Christophe",
+    "Alexandre Pétion",
+    "Genius"
+  ],
+  [
+    "Geography",
+    "Which strait separates the island of Sakhalin from mainland Asia at its narrowest point?",
+    "Strait of Nevelskoy",
+    "Bering Strait",
+    "Tsugaru Strait",
+    "La Pérouse Strait",
+    "Genius"
+  ],
+  [
+    "Geography",
+    "Which country contains the Danakil Depression along with Eritrea and Djibouti?",
+    "Ethiopia",
+    "Chad",
+    "Sudan",
+    "Somalia",
+    "Genius"
+  ],
+  [
+    "Geography",
+    "Which European national capital lies on the Dâmbovița River?",
+    "Bucharest",
+    "Sofia",
+    "Belgrade",
+    "Budapest",
+    "Genius"
+  ],
+  [
+    "Geography",
+    "Which river flows through Baghdad?",
+    "Tigris",
+    "Euphrates",
+    "Jordan",
+    "Karun",
+    "Genius"
+  ],
+  [
+    "Geography",
+    "Which African lake is the source of the Blue Nile?",
+    "Lake Tana",
+    "Lake Albert",
+    "Lake Edward",
+    "Lake Malawi",
+    "Genius"
+  ],
+  [
+    "Geography",
+    "Which island contains the highest mountain in the Caribbean, Pico Duarte?",
+    "Hispaniola",
+    "Cuba",
+    "Jamaica",
+    "Puerto Rico",
+    "Genius"
+  ],
+  [
+    "Geography",
+    "Which country has an exclave named Nakhchivan?",
+    "Azerbaijan",
+    "Georgia",
+    "Armenia",
+    "Turkmenistan",
+    "Genius"
+  ],
+  [
+    "Geography",
+    "Which mountain range includes Mount Elbrus?",
+    "Caucasus",
+    "Alps",
+    "Carpathians",
+    "Pyrenees",
+    "Genius"
+  ],
+  [
+    "Books",
+    "Who wrote the novel The Master and Margarita?",
+    "Mikhail Bulgakov",
+    "Anton Chekhov",
+    "Ivan Turgenev",
+    "Boris Pasternak",
+    "Genius"
+  ],
+  [
+    "Books",
+    "Which author wrote The Book of Disquiet?",
+    "Fernando Pessoa",
+    "José Saramago",
+    "Jorge Luis Borges",
+    "Italo Calvino",
+    "Genius"
+  ],
+  [
+    "Books",
+    "Who wrote The Interpretation of Dreams, published with a 1900 date?",
+    "Sigmund Freud",
+    "Carl Jung",
+    "Alfred Adler",
+    "William James",
+    "Genius"
+  ],
+  [
+    "Books",
+    "Which writer created the fictional Yoknapatawpha County?",
+    "William Faulkner",
+    "John Steinbeck",
+    "Ernest Hemingway",
+    "Flannery O'Connor",
+    "Genius"
+  ],
+  [
+    "Books",
+    "Who wrote the novel Things Fall Apart?",
+    "Chinua Achebe",
+    "Wole Soyinka",
+    "Ngũgĩ wa Thiong'o",
+    "Ben Okri",
+    "Genius"
+  ],
+  [
+    "Books",
+    "Which poet wrote the collection Les Fleurs du mal?",
+    "Charles Baudelaire",
+    "Arthur Rimbaud",
+    "Paul Verlaine",
+    "Stéphane Mallarmé",
+    "Genius"
+  ],
+  [
+    "Books",
+    "Who wrote the novel The Street, published in 1946?",
+    "Ann Petry",
+    "Zora Neale Hurston",
+    "Nella Larsen",
+    "Toni Morrison",
+    "Genius"
+  ],
+  [
+    "Music",
+    "Which composer wrote the orchestral work Turangalîla-Symphonie?",
+    "Olivier Messiaen",
+    "Pierre Boulez",
+    "Claude Debussy",
+    "Maurice Ravel",
+    "Genius"
+  ],
+  [
+    "Music",
+    "Which jazz musician composed the standard 'Giant Steps'?",
+    "John Coltrane",
+    "Miles Davis",
+    "Thelonious Monk",
+    "Charles Mingus",
+    "Genius"
+  ],
+  [
+    "Music",
+    "Which composer's opera Wozzeck premiered in 1925?",
+    "Alban Berg",
+    "Arnold Schoenberg",
+    "Anton Webern",
+    "Richard Strauss",
+    "Genius"
+  ],
+  [
+    "Music",
+    "Which interval spans six semitones in twelve-tone equal temperament?",
+    "Tritone",
+    "Perfect fifth",
+    "Major third",
+    "Minor sixth",
+    "Genius"
+  ],
+  [
+    "Music",
+    "Which pianist and composer wrote 'Round Midnight'?",
+    "Thelonious Monk",
+    "Bill Evans",
+    "Herbie Hancock",
+    "Bud Powell",
+    "Genius"
+  ],
+  [
+    "Music",
+    "Which composer wrote the set of piano pieces titled Goyescas?",
+    "Enrique Granados",
+    "Isaac Albéniz",
+    "Manuel de Falla",
+    "Joaquín Rodrigo",
+    "Genius"
+  ],
+  [
+    "Technology",
+    "Which algorithm finds shortest paths from one source in a graph with nonnegative edge weights?",
+    "Dijkstra's algorithm",
+    "Kruskal's algorithm",
+    "Prim's algorithm",
+    "Quicksort",
+    "Genius"
+  ],
+  [
+    "Technology",
+    "What is the usual name for a database transaction property's guarantee that changes are permanent after commit?",
+    "Durability",
+    "Isolation",
+    "Atomicity",
+    "Consistency",
+    "Genius"
+  ],
+  [
+    "Technology",
+    "Which protocol translates domain names into IP addresses?",
+    "DNS",
+    "SMTP",
+    "FTP",
+    "SSH",
+    "Genius"
+  ],
+  [
+    "Technology",
+    "What is the name of the computer architecture that stores instructions and data in the same memory?",
+    "Von Neumann architecture",
+    "Harvard architecture",
+    "Itanium architecture",
+    "Dataflow architecture",
+    "Genius"
+  ],
+  [
+    "Technology",
+    "Which data structure is normally used by breadth-first search?",
+    "Queue",
+    "Stack",
+    "Heap",
+    "Binary search tree",
+    "Genius"
+  ],
+  [
+    "Technology",
+    "Which type of cryptography uses a public key to verify a digital signature?",
+    "Asymmetric cryptography",
+    "Symmetric cryptography",
+    "Run-length encoding",
+    "Error correction",
+    "Genius"
+  ],
+  [
+    "Numbers",
+    "What is the smallest positive integer with exactly six positive divisors?",
+    "12",
+    "10",
+    "18",
+    "20",
+    "Genius"
+  ],
+  [
+    "Numbers",
+    "What is the sum of the interior angles of a regular dodecagon in degrees?",
+    "1800",
+    "1440",
+    "1980",
+    "2160",
+    "Genius"
+  ],
+  [
+    "Numbers",
+    "What is the Euler totient of 36?",
+    "12",
+    "18",
+    "9",
+    "24",
+    "Genius"
+  ],
+  [
+    "Numbers",
+    "What is the binary representation of decimal 45?",
+    "101101",
+    "110101",
+    "101011",
+    "111001",
+    "Genius"
+  ],
+  [
+    "Numbers",
+    "What is the determinant of the matrix with rows (3, 7) and (2, 5)?",
+    "1",
+    "29",
+    "-1",
+    "15",
+    "Genius"
+  ],
+  [
+    "Sports",
+    "Which nation won the inaugural FIFA Men's World Cup in 1930?",
+    "Uruguay",
+    "Argentina",
+    "Brazil",
+    "Italy",
+    "Genius"
+  ],
+  [
+    "Sports",
+    "In cricket, what is the term for dismissing three batters with three consecutive deliveries?",
+    "Hat-trick",
+    "Maiden",
+    "Century",
+    "Yorker",
+    "Genius"
+  ],
+  [
+    "Sports",
+    "In fencing, which weapon allows scoring with the entire body as a valid target?",
+    "Épée",
+    "Foil",
+    "Sabre",
+    "Rapier",
+    "Genius"
+  ],
+  [
+    "General knowledge",
+    "Which sociologist introduced the concept of the looking-glass self?",
+    "Charles Horton Cooley",
+    "George Herbert Mead",
+    "Erving Goffman",
+    "Robert K. Merton",
+    "Genius"
+  ],
+  [
+    "General knowledge",
+    "Which sociologist wrote The Protestant Ethic and the Spirit of Capitalism?",
+    "Max Weber",
+    "Émile Durkheim",
+    "Karl Marx",
+    "Georg Simmel",
+    "Genius"
+  ],
+  [
+    "General knowledge",
+    "What philosophical term describes the study of knowledge and justification?",
+    "Epistemology",
+    "Ontology",
+    "Axiology",
+    "Teleology",
+    "Genius"
+  ],
+  [
+    "General knowledge",
+    "Which economic measure expresses inequality on a scale commonly running from zero to one?",
+    "Gini coefficient",
+    "Consumer price index",
+    "Purchasing power parity",
+    "Gross domestic product",
+    "Genius"
+  ],
+  [
+    "General knowledge",
+    "Which philosopher wrote the Critique of Pure Reason?",
+    "Immanuel Kant",
+    "David Hume",
+    "G. W. F. Hegel",
+    "Arthur Schopenhauer",
+    "Genius"
+  ],
+  [
+    "Food and drink",
+    "Which bacterium is traditionally used in conjunction with Streptococcus thermophilus to make yogurt?",
+    "Lactobacillus delbrueckii subsp. bulgaricus",
+    "Escherichia coli",
+    "Acetobacter aceti",
+    "Bacillus subtilis",
+    "Genius"
+  ],
+  [
+    "Food and drink",
+    "Which sugar is commonly known as milk sugar?",
+    "Lactose",
+    "Maltose",
+    "Sucrose",
+    "Fructose",
+    "Genius"
+  ]
+]

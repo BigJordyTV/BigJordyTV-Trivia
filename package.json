@@ -1,0 +1,11 @@
+{
+  "name": "big-jordy-tv-trivia",
+  "version": "6.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node scripts/preview.mjs"
+  }
+}
